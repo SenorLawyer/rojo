@@ -30,7 +30,7 @@ Rojo uses [Rokit][Rokit] as a toolchain manager to ensure all developers and CI 
 
 To test Rojo's server, run `cargo test --locked`.
 
-To test Rojo's client, run the script `scripts/unit-test-plugins.sh` or the equivalent commands.
+To test Rojo's client, run the script `scripts/unit-test-plugin.sh` or the equivalent commands.
 
 Write new tests when adding new features or fixing bugs. Ensure that the tests showcase the intended behavior and are clearly named.
 
